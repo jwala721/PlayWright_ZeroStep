@@ -1,0 +1,40 @@
+{
+  "name": "nopcommerce-ai-automation",
+  "version": "1.0.0",
+  "description": "NopCommerce test automation using Playwright and Zerostep AI",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:dev": "NODE_ENV=dev playwright test",
+    "test:staging": "NODE_ENV=staging playwright test",
+    "test:prod": "NODE_ENV=prod playwright test",
+    "test:dev:headed": "NODE_ENV=dev playwright test --headed",
+    "test:staging:headed": "NODE_ENV=staging playwright test --headed",
+    "test:registration": "playwright test tests/registration.test.js",
+    "test:login": "playwright test tests/login.test.js",
+    "test:cart": "playwright test tests/cart.test.js",
+    "test:checkout": "playwright test tests/checkout.test.js",
+    "report": "playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "testing",
+    "automation",
+    "zerostep",
+    "ai"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.54.1",
+    "@types/node": "^24.1.0",
+    "dotenv": "^16.0.3"
+  },
+  "dependencies": {
+    "@zerostep/playwright": "^0.1.5"
+  }
+}
